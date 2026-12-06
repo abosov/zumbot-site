@@ -96,6 +96,41 @@
   .cta { border: 1px solid var(--navy); padding: clamp(40px, 7vw, 88px); text-align: center; margin-top: 120px; background: var(--paper); }
   .cta .msg { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 24px 0; max-width: 640px; margin: 32px auto 0; font: italic 20px/1.5 var(--serif); color: var(--navy); }
   footer { color: var(--muted); font-size: 13px; letter-spacing: .03em; padding: 64px 0 48px; text-align: center; }
+  /* Телефон и узкие экраны */
+  html, body { overflow-x: hidden; }
+</style>
+<style media="(max-width: 760px)">
+  /* Телефон и узкие экраны */
+  body { font-size: 16px; }
+  .wrap { padding: 0 20px; }
+  nav { flex-direction: column; align-items: flex-start; gap: 14px; padding: 22px 0 18px; }
+  .logo { font-size: 12px; } .logo b { font-size: 22px; display: block; margin: 0 0 6px; }
+  nav ul { flex-wrap: wrap; gap: 8px 20px; font-size: 11px; letter-spacing: .12em; }
+  .hero { gap: 40px; padding: 40px 0 56px; }
+  h1 { font-size: 34px; margin-bottom: 20px; }
+  .lead { font-size: 16px; margin-bottom: 28px; }
+  .pills span { padding: 12px 18px; font-size: 11px; letter-spacing: .12em; }
+  .motto { font-size: 18px; margin-top: 28px; }
+  .photo { max-width: calc(100% - 18px); justify-self: start; }
+  .stats { padding: 24px 0; }
+  .stats div, .stats div:first-child { border-left: 0; padding: 0; }
+  .stats div + div { border-top: 1px solid var(--line); padding-top: 20px; }
+  .stats b { font-size: 36px; }
+  section { padding-top: 72px; }
+  h2 { font-size: 30px; }
+  .sub { margin-bottom: 32px; }
+  .card { padding: 26px 0; } .card h3 { font-size: 23px; }
+  .band { margin: 72px -20px 0; padding: 48px 24px; }
+  .roadmap { display: none; }
+  .steps { gap: 28px; } .step h3 { font-size: 24px; }
+  .plan { grid-template-columns: 1fr; gap: 14px; padding: 24px 22px; margin-top: 40px; }
+  .plan .badge { width: auto; place-items: start; }
+  .split { gap: 32px; }
+  summary { font-size: 20px; padding-right: 28px; position: relative; }
+  summary::after { float: none; position: absolute; right: 0; top: 0; }
+  .cta { margin-top: 72px; padding: 36px 20px; }
+  .cta .msg { font-size: 18px; }
+  footer { padding: 48px 0 36px; }
 </style>
 </head>
 <body>
