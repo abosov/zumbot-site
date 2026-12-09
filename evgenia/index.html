@@ -42,6 +42,7 @@
   .photo .frame { position: absolute; inset: 0 0 0 0; transform: translate(18px, 18px); border: 1px solid var(--brass); }
   .photo .img { position: absolute; inset: 0; overflow: hidden; background: var(--stone); }
   .photo .img img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; filter: saturate(.85); }
+  .photo .img video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; filter: saturate(.85); }
 
   .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 36px 0; row-gap: 24px; }
   .stats div { padding: 0 24px; border-left: 1px solid var(--line); }
@@ -160,7 +161,7 @@
       <p class="price-line">60 минут · 5 000 ₽ · по видеосвязи</p>
       <p class="motto">Понятный план · поддержка между встречами</p>
     </div>
-    <div class="photo"><div class="frame"></div><div class="img"><img src="img/evgenia.jpg" alt="Евгения, психолог для пар"></div></div>
+    <div class="photo"><div class="frame"></div><div class="img"><img src="img/evgenia.jpg" alt="Евгения, психолог для пар"><video src="img/evgenia-live.mp4" poster="img/evgenia.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div></div>
   </div>
 
   <div class="stats">
