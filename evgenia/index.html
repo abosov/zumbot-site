@@ -86,6 +86,11 @@
   ul.check li { padding: 18px 0 18px 44px; border-bottom: 1px solid var(--line); position: relative; }
   ul.check li::before { content: ""; position: absolute; left: 0; top: 32px; width: 24px; height: 1px; background: var(--brass); }
 
+  .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 56px; border-top: 1px solid var(--line); }
+  .review { padding: 36px 0; border-bottom: 1px solid var(--line); margin: 0; }
+  .review blockquote { margin: 0; font: italic 22px/1.45 var(--serif); color: var(--navy); }
+  .review figcaption { margin-top: 14px; font-size: 13px; letter-spacing: .04em; color: var(--muted); }
+  .reviews-note { margin: 20px 0 0; font-size: 13px; color: var(--muted); }
   .docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px; margin-top: 56px; }
   .docs a { display: block; color: var(--ink); text-decoration: none; }
   .docs img { width: 100%; height: auto; aspect-ratio: 520 / 362; object-fit: cover; display: block; border: 1px solid var(--line); background: var(--paper); transition: border-color .2s; }
@@ -144,7 +149,7 @@
 <div class="wrap">
   <nav>
     <div class="logo"><b>Евгения</b> · психолог для пар</div>
-    <ul><li><a href="#how">Как работаю</a></li><li><a href="#path">План</a></li><li><a href="#between">Между встречами</a></li><li><a href="#faq">Вопросы</a></li></ul>
+    <ul><li><a href="#how">Как работаю</a></li><li><a href="#path">План</a></li><li><a href="#between">Между встречами</a></li><li><a href="#reviews">Отзывы</a></li><li><a href="#faq">Вопросы</a></li></ul>
   </nav>
 
   <div class="hero">
@@ -233,6 +238,18 @@
       <a href="img/docs/cert-child-psychology.webp"><img src="img/docs/cert-child-psychology-sm.webp" loading="lazy" width="520" height="357" alt="Удостоверение о повышении квалификации, Московский институт психоанализа, 2020"><span><b>Повышение квалификации, 220 ч</b>Московский институт психоанализа, работа с детьми и родителями, 2020</span></a>
     </div>
     <p class="docs-note">Нажмите на документ, чтобы открыть крупно. Номера документов скрыты.</p>
+  </section>
+
+  <section id="reviews">
+    <h2>Что говорят <em>пары</em></h2>
+    <p class="sub">Рейтинг 4,93 по 30 отзывам на Profi.ru. Несколько отзывов о работе с парами — дословно, с сокращениями.</p>
+    <div class="reviews">
+      <figure class="review"><blockquote>«Внимательно выслушала нас и раскрыла причины конфликтов… Пришли с мыслями о расставании, а сейчас с радостью строим совместные планы».</blockquote><figcaption>Ксения · август 2024 · Profi.ru</figcaption></figure>
+      <figure class="review"><blockquote>«Для мужа это был первый опыт общения с психологом, впечатления положительные, абсолютно адекватный специалист».</blockquote><figcaption>Алёна · июнь 2025 · Profi.ru</figcaption></figure>
+      <figure class="review"><blockquote>«Мы с мужем смогли убрать негатив из ситуации и наконец снова найти общий язык».</blockquote><figcaption>Ирина · сентябрь 2025 · Profi.ru</figcaption></figure>
+      <figure class="review"><blockquote>«Планировалась сессия с женой, но она не захотела… Евгения чувствует клиента и не давит на него».</blockquote><figcaption>Сергей · апрель 2024 · Profi.ru</figcaption></figure>
+    </div>
+    <p class="reviews-note">Все отзывы — в анкете Евгении на Profi.ru.</p>
   </section>
 
   <section id="faq">
