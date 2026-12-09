@@ -86,6 +86,13 @@
   ul.check li { padding: 18px 0 18px 44px; border-bottom: 1px solid var(--line); position: relative; }
   ul.check li::before { content: ""; position: absolute; left: 0; top: 32px; width: 24px; height: 1px; background: var(--brass); }
 
+  .docs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 32px; margin-top: 56px; }
+  .docs a { display: block; color: var(--ink); text-decoration: none; }
+  .docs img { width: 100%; height: auto; aspect-ratio: 520 / 362; object-fit: cover; display: block; border: 1px solid var(--line); background: var(--paper); transition: border-color .2s; }
+  .docs a:hover img { border-color: var(--brass); }
+  .docs span { display: block; margin-top: 12px; font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .docs b { display: block; font: 400 20px/1.3 var(--serif); color: var(--ink); }
+  .docs-note { margin: 20px 0 0; font-size: 13px; color: var(--muted); }
   details { border-bottom: 1px solid var(--line); padding: 26px 0; }
   #faq h2 { margin-bottom: 32px; } #faq details:first-of-type { border-top: 1px solid var(--line); }
   summary { cursor: pointer; font: 400 23px/1.3 var(--serif); list-style: none; }
@@ -155,6 +162,7 @@
     <div><b>2018</b><span>магистр психологии МПГУ, диплом с отличием</span></div>
     <div><b>3 ступени</b><span>обучения ЭФТ: базовый и продвинутый курсы, «15 шагов к сертификации ICEEFT» (2020–2022)</span></div>
     <div><b>ICEEFT</b><span>член Международного центра ЭФТ</span></div>
+    <div><b>4,93</b><span>рейтинг на Profi.ru, 30 отзывов</span></div>
   </div>
 
   <section id="how">
@@ -219,10 +227,17 @@
       <div class="card"><h3>Нейтральность</h3><p>Я не ищу виноватого и не встаю ни на чью сторону. Проблема не в ком-то из вас, а в том, что происходит между вами.</p></div>
       <div class="card"><h3>Проверено площадкой</h3><p>Документы об образовании проверены Profi.ru.</p></div>
     </div>
+    <div class="docs" id="docs">
+      <a href="img/docs/diploma-mpgu.webp"><img src="img/docs/diploma-mpgu-sm.webp" loading="lazy" width="520" height="367" alt="Диплом магистра психологии МПГУ с отличием, 2018"><span><b>Диплом магистра с отличием</b>МПГУ, психология, 2018</span></a>
+      <a href="img/docs/cert-iceeft-15-steps.webp"><img src="img/docs/cert-iceeft-15-steps-sm.webp" loading="lazy" width="520" height="363" alt="Сертификат «15 шагов к сертификации в ICEEFT», Центр системной семейной терапии, 2022"><span><b>«15 шагов к сертификации в ICEEFT»</b>Центр системной семейной терапии, 2021–2022, 69 ак. ч.</span></a>
+      <a href="img/docs/cert-child-psychology.webp"><img src="img/docs/cert-child-psychology-sm.webp" loading="lazy" width="520" height="357" alt="Удостоверение о повышении квалификации, Московский институт психоанализа, 2020"><span><b>Повышение квалификации, 220 ч</b>Московский институт психоанализа, работа с детьми и родителями, 2020</span></a>
+    </div>
+    <p class="docs-note">Нажмите на документ, чтобы открыть крупно. Номера документов скрыты.</p>
   </section>
 
   <section id="faq">
     <h2>Частые <em>вопросы</em></h2>
+    <details><summary>Как проходит первая встреча?</summary><p>Как обычная: 60 минут, 5 000 ₽, по видеосвязи — вдвоём или одному, как вам удобнее. Вы рассказываете, что происходит, я задаю вопросы. В конце вместе формулируем цель и решаем, как двигаться дальше. Ни к чему не обязывает: продолжать или нет — решаете вы.</p></details>
     <details><summary>Сколько нужно встреч?</summary><p>Это индивидуально. Точное количество мы сможем определить после первой встречи, когда составим план. По ходу работы будем вместе подводить промежуточные итоги и смотреть, есть ли движение.</p></details>
     <details><summary>Партнёр не хочет идти. Есть ли смысл прийти одной?</summary><p>Да. Когда один человек меняет свою часть круга, меняется и сам круг. Иногда после этого партнёр тоже решает присоединиться.</p></details>
     <details><summary>Вы будете на чьей-то стороне?</summary><p>Нет. Моя задача — помочь каждому услышать себя и другого.</p></details>
